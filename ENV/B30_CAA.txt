@@ -12,7 +12,7 @@ CAA30PATH=D:\catia\ENV\CAA\B30
 VSKnowledgeDataPath=%ENVPATH%\CAA\Conf\
 cnextoutput=%ENVPATH%\R30-CAA-log.txt
 !--------------------------------------------------------
-CATInstallPath=C:\Program Files\Dassault Systemes\B30\win_b64;%CAA30PATH%\win_b64
+CATInstallPath=C:\Program Files\DCS\3DCS_V5_8_0_0_0_R30;C:\Program Files\Dassault Systemes\B30\win_b64;%CAA30PATH%\win_b64
 CATDLLPath=C:\Program Files\Dassault Systemes\B30\win_b64\code\bin;%CAA30PATH%\win_b64\code\bin
 CATICPath=C:\Program Files\Dassault Systemes\B30\win_b64\code\productIC;%CAA30PATH%\win_b64\code\productIC
 CATCommandPath=C:\Program Files\Dassault Systemes\B30\win_b64\code\command;%CAA30PATH%\win_b64\code\command
@@ -46,3 +46,5 @@ CLASSPATH=%CLASSPATH_JDBC%;%CLASSPATH%
 PATH=C:\Program Files\Dassault Systemes\B30\win_b64\code\bin;C:\Program Files\Dassault Systemes\B30\win_b64\code\command;%CAA30PATH%\win_b64\code\bin;%CAA30PATH%\win_b64\code\command;%JAVA_HOME%\bin;%PATH%
 TAILLE_MEMOIRE_CHOISIE=1
 CATNoStartDocument=YES
+KMP_DUPLICATE_LIB_OK=TRUE
+DCS_V5_HELP_DIR=D:\tt\Documents\3dcs\Help Manual
