@@ -7,8 +7,8 @@ ENV\.temp\
 ENV\catia standard parts
 .vs\*
 .vscode\*
-
-
+CML\*
+CML\CML.catvba
 
 # CATIA Disposable Settings (Cache, Window Positions, History)
 DialogPosition.CATSettings
